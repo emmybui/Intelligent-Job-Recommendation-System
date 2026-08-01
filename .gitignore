@@ -1,0 +1,26 @@
+# Du lieu raw PDF resume - khong push len GitHub (dung luong lon, du thua vi da co Resume.csv)
+data/raw/resumes/pdf/
+
+# Du lieu raw qua lon, vuot gioi han GitHub (100MB) hoac gan sat nguong (50MB)
+# -> chi push data/cleaned/ (da qua xu ly, nho gon) len GitHub.
+data/raw/jobs/job_descriptions.csv
+data/raw/resumes/Resume.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Env / secrets
+.env
