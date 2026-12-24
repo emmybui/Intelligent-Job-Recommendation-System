@@ -1,0 +1,25 @@
+numpy==2.0.2
+pandas>=2.2,<3
+pyarrow==21.0.0
+matplotlib>=3.8,<4
+seaborn>=0.13,<1
+scipy>=1.11,<2
+# Semantic embeddings / sequential SBERT fine-tuning
+torch>=2.4,<3
+sentence-transformers>=3.4,<6
+transformers>=4.48,<5
+datasets==4.8.5
+accelerate>=1,<2
+# Heterogeneous graph / ranking / baselines
+torch-geometric>=2.6,<3
+scikit-learn>=1.5,<2
+lightgbm>=4.5,<5
+faiss-cpu>=1.9,<2
+tqdm>=4.66,<5
+# Notebook environment
+jupyterlab>=4,<5
+ipykernel>=6,<8
+# Demo support
+streamlit>=1.40,<2
+filelock>=3.13,<4
+threadpoolctl>=3.5,<4
