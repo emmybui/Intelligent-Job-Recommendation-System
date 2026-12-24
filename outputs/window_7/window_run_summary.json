@@ -1,0 +1,31 @@
+{
+  "seed": 42,
+  "window_id": 7,
+  "status": "COMPLETED",
+  "ref_time": "2012-06-25 00:00:00",
+  "test_end": "2012-06-26 23:59:55.593000",
+  "num_users": 49735,
+  "num_jobs": 114556,
+  "num_applications": 181834,
+  "num_history": 223007,
+  "elapsed_seconds": 1405.61,
+  "sbert_checkpoint": "/content/drive/MyDrive/job/models/temporal80_interval_v4_improved_w4567/sample/sbert_fate_window_7",
+  "m1_checkpoint": "/content/drive/MyDrive/job/models/temporal80_interval_v4_improved_w4567/sample/fate_hgt/fate_hgt_sample_w7_seed42_best.pt",
+  "fusion_checkpoint": "/content/drive/MyDrive/job/models/temporal80_interval_v4_improved_w4567/sample/fusion/adaptive_fusion_sample_w7_best_cosine.pt",
+  "selected_retrieval_m": 5000,
+  "linear_weights_zscored": {
+    "fused": 0.75,
+    "semantic": 0.1,
+    "graph": 0.075,
+    "location": 0.05,
+    "lifecycle": 0.025
+  },
+  "final_reranker": "linear",
+  "ltr_kind": "lightgbm_lambdarank",
+  "baseline_timings": {
+    "TF-IDF fit (s)": 21.2,
+    "BPR-MF train (s)": 6.1,
+    "LightGCN train (s)": 12.4
+  },
+  "output_dir": "/content/drive/MyDrive/job/outputs/temporal80_interval_v4_improved_w4567/sample/window_7"
+}

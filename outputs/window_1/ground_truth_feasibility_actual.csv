@@ -1,0 +1,2 @@
+WindowID,N_test_applications,JobID_unmatched,GT_interval_feasible_rate,GT_active_at_ref_time_rate,GT_active_at_application_rate,GT_posted_after_ref_time_rate,GT_missing_start_rate,GT_missing_end_rate
+1,78500,0,0.9962420382165605,0.9460636942675159,0.9945605095541401,0.050178343949044586,0.002751592356687898,0.00044585987261146497
