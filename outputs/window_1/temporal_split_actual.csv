@@ -1,0 +1,2 @@
+WindowID,REF_TIME,TEST_END,Valid_apps,Train_apps,Test_apps,Train_ratio,Test_ratio,Test_duration_days,Protocol
+1,2012-04-09,2012-05-12 20:43:08.410,352387,273887,78500,0.7772335528836194,0.2227664471163806,33.86329178240741,temporal80_retrospective_interval_v2

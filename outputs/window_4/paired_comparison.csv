@@ -1,0 +1,2 @@
+FATE,Best_baseline,N_users,Mean_NDCG_diff,CI_low,CI_high,P(diff<=0) bootstrap
+FATE-HGT FINAL (reranker chọn trên validation),ItemKNN (co-apply),5000,0.03926804969283865,0.03383189736208251,0.044903228737707496,0.0
